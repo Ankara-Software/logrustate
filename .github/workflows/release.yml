@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: release-logrustate
+  cancel-in-progress: false
+
 jobs:
   prepare:
     name: Create draft release
